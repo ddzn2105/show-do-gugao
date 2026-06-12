@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "question": "Quem é a mulher que é o APICE da beleza aos olhos de Gugão?",
+        "options": [
+            "Natalie Portman",
+            "Selena Gomez",
+            "Jennifer Connelly",
+            "Dua Lipa"
+        ],
+        "correct_index": 3,
+        "difficulty": 1
+    },
+    {
+        "id": 2,
+        "question": "Dentre molhos qual é o favorito de Gugão",
+        "options": [
+            "Mostarda",
+            "Barbecue",
+            "Ketchup",
+            "Maionese"
+        ],
+        "correct_index": 0,
+        "difficulty": 1
+    },
+    {
+        "id": 3,
+        "question": "Qual é minha bebida alcoolica preferida",
+        "options": [
+            "Whiskey",
+            "Gin",
+            "Vodka",
+            "Cerveja"
+        ],
+        "correct_index": 0,
+        "difficulty": 1
+    },
+    {
+        "id": 4,
+        "question": "Gugão é considerado por seus amigos (mesmo não sendo) como um:",
+        "options": [
+            "Racista",
+            "Nazista",
+            "Capacitista",
+            "Todas as alternativas passadas"
+        ],
+        "correct_index": 3,
+        "difficulty": 1
+    },
+    {
+        "id": 5,
+        "question": "Qual foi o primeiro console do Gugão?",
+        "options": [
+            "GameCube",
+            "Xbox360",
+            "Nintendo Wii",
+            "Playstation 2"
+        ],
+        "correct_index": 0,
+        "difficulty": 1
+    },
+    {
+        "id": 6,
+        "question": "Qual é o jogo de historia FAVORITO do Gugão?",
+        "options": [
+            "RDR 2",
+            "The Legend of Zelda Majoras Mask",
+            "The Legend of Zelda Twilight Princess",
+            "Elden Ring"
+        ],
+        "correct_index": 2,
+        "difficulty": 1
+    },
+    {
+        "id": 7,
+        "question": "Qual foi a primeira Waifu do Gugão?",
+        "options": [
+            "Midna(true form)",
+            "Jessica Rabbit",
+            "Lolla Bunny",
+            "Rosalina"
+        ],
+        "correct_index": 1,
+        "difficulty": 1
+    },
+    {
+        "id": 8,
+        "question": "Qual é a banda de rock favorita do Gugão?",
+        "options": [
+            "Guns n Roses",
+            "Metallica",
+            "Creed",
+            "Led Zeppelin"
+        ],
+        "correct_index": 3,
+        "difficulty": 2
+    },
+    {
+        "id": 9,
+        "question": "Qual é parte da mulher que o Gugão mais aprecia?",
+        "options": [
+            "Olhos",
+            "Coxas",
+            "Bunda",
+            "Peitos"
+        ],
+        "correct_index": 1,
+        "difficulty": 2
+    },
+    {
+        "id": 10,
+        "question": "Qual o anime favorito do Gugão?",
+        "options": [
+            "Jojo",
+            "Kobayashi Maid Dragon",
+            "Overlord",
+            "Tokyo Revengers"
+        ],
+        "correct_index": 0,
+        "difficulty": 2
+    },
+    {
+        "id": 11,
+        "question": "Qual é comida favorita do Gugão? (DIVISORA DE AGUAS)",
+        "options": [
+            "Churrasco",
+            "Sushi",
+            "Risotto",
+            "Macarrão"
+        ],
+        "correct_index": 1,
+        "difficulty": 2
+    },
+    {
+        "id": 12,
+        "question": "Qual é a banda que introduziu Gugão no Mundo do ROCK N ROLL?",
+        "options": [
+            "Metallica",
+            "Evanescence",
+            "Creed",
+            "Led Zeppelin"
+        ],
+        "correct_index": 2,
+        "difficulty": 2
+    },
+    {
+        "id": 13,
+        "question": "Qual é o filme da Disney favorito de Gugão?",
+        "options": [
+            "Lilo e Stitch",
+            "O Estranho Mundo de Jack",
+            "Tarzan",
+            "Frozen"
+        ],
+        "correct_index": 1,
+        "difficulty": 2
+    },
+    {
+        "id": 14,
+        "question": "Gugão não é o maior fã de doces mas dentre esses qual é o favorito dele?",
+        "options": [
+            "Chessecake",
+            "Doce de leite",
+            "Doce de figo",
+            "Smores"
+        ],
+        "correct_index": 0,
+        "difficulty": 2
+    },
+    {
+        "id": 15,
+        "question": "Qual foi o primeiro nick de Gugão no LOL?",
+        "options": [
+            "Tantinhos",
+            "Beatrix Nero",
+            "guicow",
+            "Death Lullaby"
+        ],
+        "correct_index": 2,
+        "difficulty": 3
+    },
+    {
+        "id": 16,
+        "question": "Dentre as Mitoligias antigas tem uma que Gugão é apaixonado, qual é ela?",
+        "options": [
+            "Nordica",
+            "Egipicia",
+            "Grega",
+            "Asteca"
+        ],
+        "correct_index": 1,
+        "difficulty": 3
+    },
+    {
+        "id": 17,
+        "question": "Qual dessas coisas Gugão odeia?",
+        "options": [
+            "Café",
+            "Mel",
+            "Fígado",
+            "Geleia de Mocotó"
+        ],
+        "correct_index": 0,
+        "difficulty": 3
+    },
+    {
+        "id": 18,
+        "question": "Qual é o pokemon favorito de Gugão?",
+        "options": [
+            "Gardevoir",
+            "Hitmonlee",
+            "Lucario",
+            "Mismagius"
+        ],
+        "correct_index": 1,
+        "difficulty": 3
+    },
+    {
+        "id": 19,
+        "question": "Qual é a musica da Dua lipa favorita de Gugão?",
+        "options": [
+            "One Kiss",
+            "New rules",
+            "Be the One",
+            "Homesick"
+        ],
+        "correct_index": 3,
+        "difficulty": 3
+    },
+    {
+        "id": 20,
+        "question": "Qual é o antagonista de jojo favorito de Gugão?",
+        "options": [
+            "Enrico Pucci",
+            "Diavolo",
+            "Dio Brando",
+            "Funny Valentine"
+        ],
+        "correct_index": 3,
+        "difficulty": 3
+    },
+    {
+        "id": 21,
+        "question": "Qual desses jogos Gugão mais zerou?",
+        "options": [
+            "Elden ring",
+            "The Legend of Zelda Twilight Princess",
+            "GTA 5",
+            "Dark Souls 3"
+        ],
+        "correct_index": 1,
+        "difficulty": 3
+    },
+    {
+        "id": 22,
+        "question": "Qual é o time de futebol que Gugão diz torcer?",
+        "options": [
+            "Vasco da Gama",
+            "Grêmio",
+            "Internacional",
+            "Flamengo"
+        ],
+        "correct_index": 1,
+        "difficulty": 2
+    },
+    {
+        "id": 23,
+        "question": "Qual é a personagem de LOL que Gugão mais admira?",
+        "options": [
+            "Qiyana",
+            "Sona",
+            "Yunara",
+            "Le Blanc"
+        ],
+        "correct_index": 0,
+        "difficulty": 2
+    },
+    {
+        "id": 24,
+        "question": "Qual é o nome da primeira Ex de Gugão?",
+        "options": [
+            "Amanda",
+            "Liz",
+            "Maria Clara",
+            "Maria Luiza"
+        ],
+        "correct_index": 1,
+        "difficulty": 3
+    },
+    {
+        "id": 25,
+        "question": "Qual a cor favorita de Gugão?",
+        "options": [
+            "Lilás",
+            "Magenta",
+            "Carmesin",
+            "Roxo"
+        ],
+        "correct_index": 3,
+        "difficulty": 2
+    }
+]
